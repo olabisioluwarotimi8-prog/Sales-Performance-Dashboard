@@ -1,4 +1,5 @@
 # Sales-Performance-Dashboard
+![Sales Dashboard](dashboard%201.png)
 Sales Performance Dashboard - Excel
 
 Analysed 1,500 sales orders using Microsoft Excel to track KPIs and business trends.
@@ -16,4 +17,4 @@ Slicers and Dashboard Design
 
 ## Files
 rotimi project 1.xlsx - Cleaned sales data and Dashboard
-
+dashboard 1.png- Dashboard screenshot
